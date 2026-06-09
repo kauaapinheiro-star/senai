@@ -1,10 +1,15 @@
 Crie o nome de 10 alunos aleatórios:
 Paulo
-ana 
+Ana 
 roberto
 André
 Pedro
-joão
+João
 maria
-jó
+Jó
 matusalém
+Diego 
+Saulo
+Obama
+jonas
+tito 
