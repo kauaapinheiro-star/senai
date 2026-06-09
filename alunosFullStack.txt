@@ -1,0 +1,10 @@
+Crie o nome de 10 alunos aleatórios:
+Paulo
+ana 
+roberto
+André
+Pedro
+joão
+maria
+jó
+matusalém
